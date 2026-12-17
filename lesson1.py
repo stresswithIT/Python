@@ -10,4 +10,6 @@ for i in range(12):
 
 totalmoney=total
 print(totalmoney)
+
+print("Dalish sl nita")
     
